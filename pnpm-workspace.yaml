@@ -17,6 +17,9 @@ minimumReleaseAgeExclude:
   - ts-jest@29.4.10
   - '@orcabus/platform-cdk-constructs@1.9.2 || 1.9.5 || 1.9.6 || 1.9.7 || 1.9.9 || 1.9.10'
 overrides:
-  cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
-  glob@>=9.0.0 <14.0.6: ^14.0.6
-  minimatch@<11.0.10: ^11.0.10
+  glob@<=14.0.5: ^14.0.6
+  glob@>=13.0.5 <=14.0.5: ^14.0.6
+  glob@>=9.0.0 <13.0.7: ^14.0.0
+  minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  minimatch@>=7.4.0 <=11.0.7: ^11.0.8
+  semver@>=6.0.0 <6.3.2: ^6.3.2
